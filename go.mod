@@ -6,7 +6,7 @@ tool golang.org/x/tools/cmd/stringer
 
 require (
 	github.com/Potterli20/go-shadowsocks2 v0.0.0-20261205145745-74cb74d226ce
-	github.com/Potterli20/socks5-fork v0.0.0-20261205114133-fa0a3a1c231a
+	github.com/Potterli20/socks5-fork v0.0.0-20261206113838-91ff70305c4f
 	github.com/Potterli20/sqlite v0.0.0-20261204221342-1a385e021f20
 	github.com/apernet/quic-go v0.65.1-0.20261109005002-2895f039137a
 	github.com/coder/websocket v1.8.15
@@ -15,7 +15,7 @@ require (
 	github.com/refraction-networking/utls v1.8.3-0.20261118233537-360383f893fb
 	github.com/smartystreets/goconvey v1.8.2-0.20240306062457-a50310f1e3e5
 	github.com/stretchr/testify v1.12.1
-	github.com/xtaci/smux v1.5.62
+	github.com/xtaci/smux v1.5.63-0.20261206015423-6cbdc3c2cbdd
 	github.com/xtls/xray-core v1.260327.1-0.20261130155309-919d0ae8eb54
 	golang.org/x/crypto v0.60.0
 	golang.org/x/net v0.63.0
@@ -42,12 +42,13 @@ require (
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/molecule-man/go-brrr v1.2.0 // indirect
 	github.com/ncruces/go-strftime v1.2.0 // indirect
-	github.com/pion/transport/v5 v5.1.5 // indirect
-	github.com/puzpuzpuz/xsync/v4 v4.5.0 // indirect
+	github.com/pion/transport/v5 v5.1.6 // indirect
+	github.com/puzpuzpuz/xsync/v4 v4.5.1 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	github.com/riobard/go-bloom v0.0.0-20200614022211-cdc8013cb5b3 // indirect
 	github.com/smarty/assertions v1.15.1 // indirect
 	github.com/txthinking/runnergroup v0.0.0-20250224021307-5864ffeb65ae // indirect
+	github.com/xtaci/xlib-go v1.0.0 // indirect
 	github.com/yuin/gopher-lua v1.1.2 // indirect
 	github.com/zhigui-projects/gm-go v0.0.0-20200510034956-8e4ef670d055 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
