@@ -9,14 +9,14 @@ require (
 	github.com/Potterli20/socks5-fork v0.0.0-20261206113838-91ff70305c4f
 	github.com/Potterli20/sqlite v0.0.0-20261204221342-1a385e021f20
 	github.com/apernet/quic-go v0.65.1-0.20261109005002-2895f039137a
-	github.com/coder/websocket v1.8.15
+	github.com/coder/websocket v1.8.16
 	github.com/database64128/tfo-go/v2 v2.4.3-0.20261109215501-399a516e76df
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/refraction-networking/utls v1.8.3-0.20261118233537-360383f893fb
 	github.com/smartystreets/goconvey v1.8.2-0.20240306062457-a50310f1e3e5
 	github.com/stretchr/testify v1.12.1
 	github.com/xtaci/smux v1.5.63-0.20261206015423-6cbdc3c2cbdd
-	github.com/xtls/xray-core v1.260327.1-0.20261130155309-919d0ae8eb54
+	github.com/xtls/xray-core v1.260327.1-0.20261207234944-a352b7807651
 	golang.org/x/crypto v0.60.0
 	golang.org/x/net v0.63.0
 	golang.org/x/sys v0.50.0
@@ -48,6 +48,8 @@ require (
 	github.com/riobard/go-bloom v0.0.0-20200614022211-cdc8013cb5b3 // indirect
 	github.com/smarty/assertions v1.15.1 // indirect
 	github.com/txthinking/runnergroup v0.0.0-20250224021307-5864ffeb65ae // indirect
+	github.com/vishvananda/netlink v1.3.1 // indirect
+	github.com/vishvananda/netns v0.0.5 // indirect
 	github.com/xtaci/xlib-go v1.0.0 // indirect
 	github.com/yuin/gopher-lua v1.1.2 // indirect
 	github.com/zhigui-projects/gm-go v0.0.0-20200510034956-8e4ef670d055 // indirect
