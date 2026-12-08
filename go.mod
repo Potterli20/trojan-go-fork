@@ -6,7 +6,7 @@ tool golang.org/x/tools/cmd/stringer
 
 require (
 	github.com/Potterli20/go-shadowsocks2 v0.0.0-20261205145745-74cb74d226ce
-	github.com/Potterli20/socks5-fork v0.0.0-20261206113838-91ff70305c4f
+	github.com/Potterli20/socks5-fork v0.0.0-20261208040905-754ef52ffdff
 	github.com/Potterli20/sqlite v0.0.0-20261204221342-1a385e021f20
 	github.com/apernet/quic-go v0.65.1-0.20261109005002-2895f039137a
 	github.com/coder/websocket v1.8.16
@@ -16,7 +16,7 @@ require (
 	github.com/smartystreets/goconvey v1.8.2-0.20240306062457-a50310f1e3e5
 	github.com/stretchr/testify v1.12.1
 	github.com/xtaci/smux v1.5.63-0.20261206015423-6cbdc3c2cbdd
-	github.com/xtls/xray-core v1.260327.1-0.20261207234944-a352b7807651
+	github.com/xtls/xray-core v1.260327.1-0.20261208163247-760df396ed58
 	golang.org/x/crypto v0.60.0
 	golang.org/x/net v0.63.0
 	golang.org/x/sys v0.50.0
@@ -60,7 +60,7 @@ require (
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/tools v0.52.1-0.20261106145633-d407941a339a // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb // indirect
 	layeh.com/gopher-luar v1.0.11 // indirect
 	modernc.org/libc v1.83.0 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
