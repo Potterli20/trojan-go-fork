@@ -5,12 +5,12 @@ go 1.27.3
 tool golang.org/x/tools/cmd/stringer
 
 require (
-	github.com/Potterli20/go-shadowsocks2 v0.0.0-20261205145745-74cb74d226ce
-	github.com/Potterli20/socks5-fork v0.0.0-20261208175841-4f399633a75f
-	github.com/Potterli20/sqlite v0.0.0-20261209155445-b982e44e32f8
+	github.com/Potterli20/go-shadowsocks2 v0.0.0-20261210121935-83c45a4b6911
+	github.com/Potterli20/socks5-fork v0.0.0-20261210091751-45248581b8cc
+	github.com/Potterli20/sqlite v0.0.0-20261210071142-9e5d0f8fc7f8
 	github.com/apernet/quic-go v0.65.1-0.20261109005002-2895f039137a
 	github.com/coder/websocket v1.8.16
-	github.com/database64128/tfo-go/v2 v2.4.3-0.20261109215501-399a516e76df
+	github.com/database64128/tfo-go/v2 v2.4.3-0.20261209212950-e354701b44f9
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/refraction-networking/utls v1.8.3-0.20261118233537-360383f893fb
 	github.com/smartystreets/goconvey v1.8.2-0.20240306062457-a50310f1e3e5
@@ -62,7 +62,7 @@ require (
 	golang.org/x/tools v0.53.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261208174415-ec42e8b014cb // indirect
 	layeh.com/gopher-luar v1.0.11 // indirect
-	modernc.org/libc v1.83.0 // indirect
+	modernc.org/libc v1.83.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.13.1 // indirect
 	modernc.org/sqlite v1.64.0 // indirect
