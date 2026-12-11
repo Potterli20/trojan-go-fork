@@ -6,8 +6,8 @@ tool golang.org/x/tools/cmd/stringer
 
 require (
 	github.com/Potterli20/go-shadowsocks2 v0.0.0-20261210121935-83c45a4b6911
-	github.com/Potterli20/socks5-fork v0.0.0-20261210091751-45248581b8cc
-	github.com/Potterli20/sqlite v0.0.0-20261210071142-9e5d0f8fc7f8
+	github.com/Potterli20/socks5-fork v0.0.0-20261211053917-92afddd3d6eb
+	github.com/Potterli20/sqlite v0.0.0-20261211020654-b939f3cc7799
 	github.com/apernet/quic-go v0.65.1-0.20261109005002-2895f039137a
 	github.com/coder/websocket v1.8.16
 	github.com/database64128/tfo-go/v2 v2.4.3-0.20261209212950-e354701b44f9
@@ -41,7 +41,7 @@ require (
 	github.com/klauspost/cpuid/v2 v2.4.2 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/molecule-man/go-brrr v1.2.0 // indirect
-	github.com/ncruces/go-strftime v1.2.0 // indirect
+	github.com/ncruces/go-strftime v1.2.1 // indirect
 	github.com/pion/transport/v5 v5.1.6 // indirect
 	github.com/puzpuzpuz/xsync/v4 v4.5.1 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
@@ -64,7 +64,7 @@ require (
 	layeh.com/gopher-luar v1.0.11 // indirect
 	modernc.org/libc v1.83.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
-	modernc.org/memory v1.13.1 // indirect
+	modernc.org/memory v1.13.2 // indirect
 	modernc.org/sqlite v1.64.0 // indirect
 )
 
