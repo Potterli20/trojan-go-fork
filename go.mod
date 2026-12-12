@@ -7,7 +7,7 @@ tool golang.org/x/tools/cmd/stringer
 require (
 	github.com/Potterli20/go-shadowsocks2 v0.0.0-20261210121935-83c45a4b6911
 	github.com/Potterli20/socks5-fork v0.0.0-20261211053917-92afddd3d6eb
-	github.com/Potterli20/sqlite v0.0.0-20261211020654-b939f3cc7799
+	github.com/Potterli20/sqlite v0.0.0-20261211184726-41c232118ac0
 	github.com/apernet/quic-go v0.65.1-0.20261109005002-2895f039137a
 	github.com/coder/websocket v1.8.16
 	github.com/database64128/tfo-go/v2 v2.4.3-0.20261209212950-e354701b44f9
@@ -16,7 +16,7 @@ require (
 	github.com/smartystreets/goconvey v1.8.2-0.20240306062457-a50310f1e3e5
 	github.com/stretchr/testify v1.12.1
 	github.com/xtaci/smux v1.5.63
-	github.com/xtls/xray-core v1.260327.1-0.20261208203704-61fc41d27e4e
+	github.com/xtls/xray-core v1.260327.1-0.20261211233457-ea4ba94dc7e6
 	golang.org/x/crypto v0.61.0
 	golang.org/x/net v0.65.0
 	golang.org/x/sys v0.51.0
