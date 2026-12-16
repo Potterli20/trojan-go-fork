@@ -5,8 +5,8 @@ go 1.27.3
 tool golang.org/x/tools/cmd/stringer
 
 require (
-	github.com/Potterli20/go-shadowsocks2 v0.0.0-20261210121935-83c45a4b6911
-	github.com/Potterli20/socks5-fork v0.0.0-20261215115519-a504d7a3320d
+	github.com/Potterli20/go-shadowsocks2 v0.0.0-20261216081640-6bc879b6962e
+	github.com/Potterli20/socks5-fork v0.0.0-20261216112127-d352baaa47ac
 	github.com/Potterli20/sqlite v0.0.0-20261213203059-6597e506d0ac
 	github.com/apernet/quic-go v0.65.1-0.20261109005002-2895f039137a
 	github.com/coder/websocket v1.8.16
@@ -16,7 +16,7 @@ require (
 	github.com/smartystreets/goconvey v1.8.2-0.20240306062457-a50310f1e3e5
 	github.com/stretchr/testify v1.12.1
 	github.com/xtaci/smux v1.5.63
-	github.com/xtls/xray-core v1.260327.1-0.20261215230256-d0a99089d135
+	github.com/xtls/xray-core v1.260327.1-0.20261216132549-b813aa5f512c
 	golang.org/x/crypto v0.62.0
 	golang.org/x/net v0.65.0
 	golang.org/x/sys v0.51.0
@@ -33,7 +33,7 @@ require (
 	github.com/database64128/netx-go v0.1.1 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/google/uuid v1.6.1-0.20241114170450-2d3c2a9cc518 // indirect
-	github.com/gopherjs/gopherjs v1.21.2-0.20261214233928-38717a28be63 // indirect
+	github.com/gopherjs/gopherjs v1.21.2-0.20261216125554-c70ca09561b7 // indirect
 	github.com/jinzhu/inflection v1.0.0 // indirect
 	github.com/jinzhu/now v1.1.5 // indirect
 	github.com/jtolds/gls v4.20.0+incompatible // indirect
