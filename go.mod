@@ -7,7 +7,7 @@ tool golang.org/x/tools/cmd/stringer
 require (
 	github.com/Potterli20/go-shadowsocks2 v0.0.0-20261216191334-1f5c206b7c28
 	github.com/Potterli20/socks5-fork v0.0.0-20261218092029-fff4aaf34f1f
-	github.com/Potterli20/sqlite v0.0.0-20261213203059-6597e506d0ac
+	github.com/Potterli20/sqlite v0.0.0-20261218212312-d2fba383d20b
 	github.com/apernet/quic-go v0.65.1-0.20261109005002-2895f039137a
 	github.com/coder/websocket v1.8.17
 	github.com/database64128/tfo-go/v2 v2.4.3-0.20261209212950-e354701b44f9
@@ -62,7 +62,7 @@ require (
 	golang.org/x/tools v0.54.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006 // indirect
 	layeh.com/gopher-luar v1.0.11 // indirect
-	modernc.org/libc v1.83.2 // indirect
+	modernc.org/libc v1.83.3 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.13.2 // indirect
 	modernc.org/sqlite v1.64.0 // indirect
