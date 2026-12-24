@@ -6,7 +6,7 @@ tool golang.org/x/tools/cmd/stringer
 
 require (
 	github.com/Potterli20/go-shadowsocks2 v0.0.0-20261216191334-1f5c206b7c28
-	github.com/Potterli20/socks5-fork v0.0.0-20261223132847-edd2731b8bb7
+	github.com/Potterli20/socks5-fork v0.0.0-20261224100007-86975ae22cd2
 	github.com/Potterli20/sqlite v0.0.0-20261224005833-5341d9eac5ad
 	github.com/apernet/quic-go v0.65.1-0.20261109005002-2895f039137a
 	github.com/coder/websocket v1.8.17
