@@ -4,8 +4,8 @@ github.com/HyNetworks/quic-go v0.67.1-0.20261224231705-6f76cf5b5d74 h1:kuxZa/JIj
 github.com/HyNetworks/quic-go v0.67.1-0.20261224231705-6f76cf5b5d74/go.mod h1:Q4RMLei2J91x3afUayDrFx38tB9t3O2synKp8yLplTE=
 github.com/Potterli20/go-shadowsocks2 v0.0.0-20261216191334-1f5c206b7c28 h1:gXoj2uXyPPShxvYpVO3MYYpp0zoi9gu3EaizT2K+9mk=
 github.com/Potterli20/go-shadowsocks2 v0.0.0-20261216191334-1f5c206b7c28/go.mod h1:Z76G9f8Wpjxxf6n9qOGfTWLaR7B5L0Yk8x62bDyBHcY=
-github.com/Potterli20/socks5-fork v0.0.0-20261225183503-80bcadee0e4f h1:FjAad7FBNqZwRaod0swHuGc5jK9FC+QNqiEmCy9/t0s=
-github.com/Potterli20/socks5-fork v0.0.0-20261225183503-80bcadee0e4f/go.mod h1:ShyovzQ2p6+II8bXxCY0M3tqkJ6Ml+P1aTvqaQMb6lg=
+github.com/Potterli20/socks5-fork v0.0.0-20261226010004-0d90458f72d5 h1:K7E2TSlkvZE9o+WQN28BLaUAEGgr7r5hrQEHzor3xU0=
+github.com/Potterli20/socks5-fork v0.0.0-20261226010004-0d90458f72d5/go.mod h1:Xa7SSisznpnKdrdtDHUlmhmSlhiPgrwa6LZECutOX0A=
 github.com/Potterli20/sqlite v0.0.0-20261225034143-0f6de22a90a0 h1:4C5a8VR3L+65VVwrfeTLcAJxBm/S6y0iJJqrmEwoPrY=
 github.com/Potterli20/sqlite v0.0.0-20261225034143-0f6de22a90a0/go.mod h1:yIkUGPB72DeRCStsabFvYHJpNMlhnfftPwR/+hUIR14=
 github.com/chzyer/logex v1.1.10/go.mod h1:+Ywpsq7O8HXn0nuIou7OrIPyXbp3wmkHB+jjWRnGsAI=
@@ -81,8 +81,8 @@ github.com/vishvananda/netlink v1.3.1 h1:3AEMt62VKqz90r0tmNhog0r/PpWKmrEShJU0wJW
 github.com/vishvananda/netlink v1.3.1/go.mod h1:ARtKouGSTGchR8aMwmkzC0qiNPrrWO5JS/XMVl45+b4=
 github.com/vishvananda/netns v0.0.5 h1:DfiHV+j8bA32MFM7bfEunvT8IAqQ/NzSJHtcmW5zdEY=
 github.com/vishvananda/netns v0.0.5/go.mod h1:SpkAiCQRtJ6TvvxPnOSyH3BMl6unz3xZlaprSwhNNJM=
-github.com/xtaci/smux v1.5.63 h1:8cNmpUGXZ2KLEYhmg6ekWDvJGR0WVaqFWfL2fpJc/+U=
-github.com/xtaci/smux v1.5.63/go.mod h1:iXG0QkHKuC3VhfJ6TkRx+tl0QfQs+TEzKT+ziIqjoqU=
+github.com/xtaci/smux v1.5.64-0.20261226032645-d7a01c733fce h1:usINTDa9+DApW+XO+NM5ftJy204tXd2/mLqfdGQGqSw=
+github.com/xtaci/smux v1.5.64-0.20261226032645-d7a01c733fce/go.mod h1:iXG0QkHKuC3VhfJ6TkRx+tl0QfQs+TEzKT+ziIqjoqU=
 github.com/xtaci/xlib-go v1.0.0 h1:SYwCaliBE1THXbMaYWXlE/6c30aTAUZwr6Xw6u+fN8Q=
 github.com/xtaci/xlib-go v1.0.0/go.mod h1:5J4vrn7sMuGy9N/uhR1R4Ig0VhyVHss0pdnyzDIKGKo=
 github.com/xtls/xray-core v1.260327.1-0.20261222153708-cb0b20ee851d h1:fKiNm8MvviHMyYHbkBGort9bV0C5zzbIeDYP7h1Inaw=
