@@ -4,8 +4,8 @@ github.com/HyNetworks/quic-go v0.67.1-0.20261224231705-6f76cf5b5d74 h1:kuxZa/JIj
 github.com/HyNetworks/quic-go v0.67.1-0.20261224231705-6f76cf5b5d74/go.mod h1:Q4RMLei2J91x3afUayDrFx38tB9t3O2synKp8yLplTE=
 github.com/Potterli20/go-shadowsocks2 v0.0.0-20261216191334-1f5c206b7c28 h1:gXoj2uXyPPShxvYpVO3MYYpp0zoi9gu3EaizT2K+9mk=
 github.com/Potterli20/go-shadowsocks2 v0.0.0-20261216191334-1f5c206b7c28/go.mod h1:Z76G9f8Wpjxxf6n9qOGfTWLaR7B5L0Yk8x62bDyBHcY=
-github.com/Potterli20/socks5-fork v0.0.0-20261226010004-0d90458f72d5 h1:K7E2TSlkvZE9o+WQN28BLaUAEGgr7r5hrQEHzor3xU0=
-github.com/Potterli20/socks5-fork v0.0.0-20261226010004-0d90458f72d5/go.mod h1:Xa7SSisznpnKdrdtDHUlmhmSlhiPgrwa6LZECutOX0A=
+github.com/Potterli20/socks5-fork v0.0.0-20261226093800-48faa1ae19fd h1:Eb0Y+/linXXtzfRqyEP/RaGCtZ386wtmN9cEB24zGM8=
+github.com/Potterli20/socks5-fork v0.0.0-20261226093800-48faa1ae19fd/go.mod h1:QbaqPLpVFqe5AqS6+Sl+o5F/r1KendpsiQKrHRyN0+Q=
 github.com/Potterli20/sqlite v0.0.0-20261225034143-0f6de22a90a0 h1:4C5a8VR3L+65VVwrfeTLcAJxBm/S6y0iJJqrmEwoPrY=
 github.com/Potterli20/sqlite v0.0.0-20261225034143-0f6de22a90a0/go.mod h1:yIkUGPB72DeRCStsabFvYHJpNMlhnfftPwR/+hUIR14=
 github.com/chzyer/logex v1.1.10/go.mod h1:+Ywpsq7O8HXn0nuIou7OrIPyXbp3wmkHB+jjWRnGsAI=
