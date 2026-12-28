@@ -6,8 +6,8 @@ tool golang.org/x/tools/cmd/stringer
 
 require (
 	github.com/Potterli20/go-shadowsocks2 v0.0.0-20261216191334-1f5c206b7c28
-	github.com/Potterli20/socks5-fork v0.0.0-20261228004959-9884e1a435c1
-	github.com/Potterli20/sqlite v0.0.0-20261228002210-2c4226ca996e
+	github.com/Potterli20/socks5-fork v0.0.0-20261228110406-2bc7e6fa4a09
+	github.com/Potterli20/sqlite v0.0.0-20261228103108-961c35859cb2
 	github.com/apernet/quic-go v0.67.1-0.20261224231705-6f76cf5b5d74
 	github.com/coder/websocket v1.8.17
 	github.com/database64128/tfo-go/v2 v2.4.3-0.20261209212950-e354701b44f9
@@ -15,7 +15,7 @@ require (
 	github.com/refraction-networking/utls v1.8.3-0.20261118233537-360383f893fb
 	github.com/smartystreets/goconvey v1.8.2-0.20240306062457-a50310f1e3e5
 	github.com/stretchr/testify v1.12.1
-	github.com/xtaci/smux v1.5.64-0.20261227083329-ac9a2d3b3f6d
+	github.com/xtaci/smux v1.5.64
 	github.com/xtls/xray-core v1.260327.1-0.20261227235438-cfae0322b45a
 	golang.org/x/crypto v0.62.0
 	golang.org/x/net v0.65.0
@@ -42,15 +42,15 @@ require (
 	github.com/mattn/go-isatty v0.0.24 // indirect
 	github.com/molecule-man/go-brrr v1.2.0 // indirect
 	github.com/ncruces/go-strftime v1.3.0 // indirect
-	github.com/pion/transport/v5 v5.1.6 // indirect
-	github.com/puzpuzpuz/xsync/v4 v4.5.1 // indirect
+	github.com/pion/transport/v5 v5.1.7 // indirect
+	github.com/puzpuzpuz/xsync/v4 v4.5.2 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
 	github.com/riobard/go-bloom v0.0.0-20200614022211-cdc8013cb5b3 // indirect
 	github.com/smarty/assertions v1.15.1 // indirect
 	github.com/txthinking/runnergroup v0.0.0-20250224021307-5864ffeb65ae // indirect
 	github.com/vishvananda/netlink v1.3.1 // indirect
 	github.com/vishvananda/netns v0.0.5 // indirect
-	github.com/xtaci/xlib-go v1.0.0 // indirect
+	github.com/xtaci/xlib-go v1.0.10-0.20261224205032-a2d9abc2c24c // indirect
 	github.com/yuin/gopher-lua v1.1.2 // indirect
 	github.com/zhigui-projects/gm-go v0.0.0-20200510034956-8e4ef670d055 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
