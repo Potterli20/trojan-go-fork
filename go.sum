@@ -31,8 +31,8 @@ github.com/google/pprof v0.0.0-20261016150608-1facf8f91b50 h1:PlNWJRxu5APSV0pWqf
 github.com/google/pprof v0.0.0-20261016150608-1facf8f91b50/go.mod h1:yUo1AMMpsPIDFGuwDK8nLcf8+vvAd5l2O6JDZ6hpwrM=
 github.com/google/uuid v1.6.1-0.20241114170450-2d3c2a9cc518 h1:UBg1xk+oAsIVbFuGg6hdfAm7EvCv3EL80vFxJNsslqw=
 github.com/google/uuid v1.6.1-0.20241114170450-2d3c2a9cc518/go.mod h1:TIyPZe4MgqvfeYDBFedMoGGpEw/LqOeaOT+nhxU+yHo=
-github.com/gopherjs/gopherjs v1.21.2-0.20261216125554-c70ca09561b7 h1:Ea0BvJCcnpcWLSbd/sy20aCVBx1qE/GLL3CaGpnHdzo=
-github.com/gopherjs/gopherjs v1.21.2-0.20261216125554-c70ca09561b7/go.mod h1:R2HIOen3IzYSzvmvkeD8WOfiLN9wueR/T5Y+6z326Ck=
+github.com/gopherjs/gopherjs v1.21.2-0.20261229133203-dd311aa20234 h1:XaM5JRv0DDS2t0/0pVYFmllgBV8RVJ9yzGSRS9S8A2M=
+github.com/gopherjs/gopherjs v1.21.2-0.20261229133203-dd311aa20234/go.mod h1:R2HIOen3IzYSzvmvkeD8WOfiLN9wueR/T5Y+6z326Ck=
 github.com/hashicorp/golang-lru/v2 v2.0.7 h1:a+bsQ5rvGLjzHuww6tVxozPZFVghXaHOwFs4luLUK2k=
 github.com/hashicorp/golang-lru/v2 v2.0.7/go.mod h1:QeFd9opnmA6QUJc5vARoKUSoFhyfM2/ZepoAG6RGpeM=
 github.com/jinzhu/inflection v1.0.0 h1:K317FqzuhWc8YvSVlFMCCUb36O/S9MCKRDI7QkRKD/E=
@@ -81,8 +81,8 @@ github.com/vishvananda/netlink v1.3.1 h1:3AEMt62VKqz90r0tmNhog0r/PpWKmrEShJU0wJW
 github.com/vishvananda/netlink v1.3.1/go.mod h1:ARtKouGSTGchR8aMwmkzC0qiNPrrWO5JS/XMVl45+b4=
 github.com/vishvananda/netns v0.0.5 h1:DfiHV+j8bA32MFM7bfEunvT8IAqQ/NzSJHtcmW5zdEY=
 github.com/vishvananda/netns v0.0.5/go.mod h1:SpkAiCQRtJ6TvvxPnOSyH3BMl6unz3xZlaprSwhNNJM=
-github.com/xtaci/smux v1.5.64 h1:rwIB0iQKgUf1S1OzkQtw2Ntx0qYBn00SpPHqzEZ52eM=
-github.com/xtaci/smux v1.5.64/go.mod h1:YwZfnrfu9h0jfK3UFRKTMztxBQnCybtMD97MiSHU+jA=
+github.com/xtaci/smux v1.5.65-0.20261229141818-23f85b8c4563 h1:/NW7X1lPqJIvnanxvErpgc/Aaf6Q7icmHW0eQ0YJfqo=
+github.com/xtaci/smux v1.5.65-0.20261229141818-23f85b8c4563/go.mod h1:YwZfnrfu9h0jfK3UFRKTMztxBQnCybtMD97MiSHU+jA=
 github.com/xtaci/xlib-go v1.0.10-0.20261224205032-a2d9abc2c24c h1:1xluBcGbNrL5rfYlQ5LIQBrXxB9rv2JIfAVubeAPdOI=
 github.com/xtaci/xlib-go v1.0.10-0.20261224205032-a2d9abc2c24c/go.mod h1:3eLQEvNnAFjtl4KIzpGdBCNhef0ffjAkPmzMwANERaw=
 github.com/xtls/xray-core v1.260327.1-0.20261227235438-cfae0322b45a h1:Sp+a4HeigZNTHC1Q0z6pUnGQBOly3FzSsSmrX1CTeFY=
