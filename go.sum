@@ -85,8 +85,8 @@ github.com/xtaci/smux v1.5.65-0.20261229141818-23f85b8c4563 h1:/NW7X1lPqJIvnanxv
 github.com/xtaci/smux v1.5.65-0.20261229141818-23f85b8c4563/go.mod h1:YwZfnrfu9h0jfK3UFRKTMztxBQnCybtMD97MiSHU+jA=
 github.com/xtaci/xlib-go v1.0.10-0.20261224205032-a2d9abc2c24c h1:1xluBcGbNrL5rfYlQ5LIQBrXxB9rv2JIfAVubeAPdOI=
 github.com/xtaci/xlib-go v1.0.10-0.20261224205032-a2d9abc2c24c/go.mod h1:3eLQEvNnAFjtl4KIzpGdBCNhef0ffjAkPmzMwANERaw=
-github.com/xtls/xray-core v1.260327.1-0.20261227235438-cfae0322b45a h1:Sp+a4HeigZNTHC1Q0z6pUnGQBOly3FzSsSmrX1CTeFY=
-github.com/xtls/xray-core v1.260327.1-0.20261227235438-cfae0322b45a/go.mod h1:nUCpPx2/0NX7h9Bg9WYm/tkkypcAoXGCi5y+2wrUEvo=
+github.com/xtls/xray-core v1.260327.1-0.20261230051000-fcb1f6859e46 h1:8UscPapmd94tGVwDtk0IHgn8EdUh+wHCqPp/x3LVPjY=
+github.com/xtls/xray-core v1.260327.1-0.20261230051000-fcb1f6859e46/go.mod h1:nUCpPx2/0NX7h9Bg9WYm/tkkypcAoXGCi5y+2wrUEvo=
 github.com/yuin/gopher-lua v0.0.0-20190206043414-8bfc7677f583/go.mod h1:gqRgreBUhTSL0GeU64rtZ3Uq3wtjOa/TB2YfrtkCbVQ=
 github.com/yuin/gopher-lua v1.1.2 h1:yF/FjE3hD65tBbt0VXLE13HWS9h34fdzJmrWRXwobGA=
 github.com/yuin/gopher-lua v1.1.2/go.mod h1:7aRmXIWl37SqRf0koeyylBEzJ+aPt8A+mmkQ4f1ntR8=
