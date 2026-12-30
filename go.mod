@@ -16,7 +16,7 @@ require (
 	github.com/smartystreets/goconvey v1.8.2-0.20240306062457-a50310f1e3e5
 	github.com/stretchr/testify v1.12.1
 	github.com/xtaci/smux v1.5.65-0.20261229141818-23f85b8c4563
-	github.com/xtls/xray-core v1.260327.1-0.20261230051000-fcb1f6859e46
+	github.com/xtls/xray-core v1.260327.1-0.20261230062847-d58322b5b82d
 	golang.org/x/crypto v0.62.0
 	golang.org/x/net v0.65.0
 	golang.org/x/sys v0.51.0
