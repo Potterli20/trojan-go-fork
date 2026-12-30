@@ -4,8 +4,8 @@ github.com/HyNetworks/quic-go v0.67.1-0.20261229013026-da3c4c8ccae4 h1:s0YYqKDIg
 github.com/HyNetworks/quic-go v0.67.1-0.20261229013026-da3c4c8ccae4/go.mod h1:Q4RMLei2J91x3afUayDrFx38tB9t3O2synKp8yLplTE=
 github.com/Potterli20/go-shadowsocks2 v0.0.0-20261216191334-1f5c206b7c28 h1:gXoj2uXyPPShxvYpVO3MYYpp0zoi9gu3EaizT2K+9mk=
 github.com/Potterli20/go-shadowsocks2 v0.0.0-20261216191334-1f5c206b7c28/go.mod h1:Z76G9f8Wpjxxf6n9qOGfTWLaR7B5L0Yk8x62bDyBHcY=
-github.com/Potterli20/socks5-fork v0.0.0-20261228110406-2bc7e6fa4a09 h1:LVFSElgRqXwZAVh8MYoqqQ8OZclDaXHy3hWB0fD7nXE=
-github.com/Potterli20/socks5-fork v0.0.0-20261228110406-2bc7e6fa4a09/go.mod h1:1WoQuuPW64jivwKJlBrL/UJlErQKLrrXTmT8kqMAkKI=
+github.com/Potterli20/socks5-fork v0.0.0-20261230210909-ccf4e5fb7182 h1:kyXdMijvaqy/Ym031PtH5mmDXzhwflRZ+ZrAa8jvFnM=
+github.com/Potterli20/socks5-fork v0.0.0-20261230210909-ccf4e5fb7182/go.mod h1:IuJvF5AWMvvOYFjlLrqab33LXXzFuCqP3ikgA/OTatw=
 github.com/Potterli20/sqlite v0.0.0-20261228103108-961c35859cb2 h1:dszj8lZznMawNWxdhKXDUr6Eby8EA/YP4c5ksUoWYWI=
 github.com/Potterli20/sqlite v0.0.0-20261228103108-961c35859cb2/go.mod h1:J8IxKElo1Sj6jX26p3xDsHJ6IFvN6p39/wynmVYs3VU=
 github.com/chzyer/logex v1.1.10/go.mod h1:+Ywpsq7O8HXn0nuIou7OrIPyXbp3wmkHB+jjWRnGsAI=
@@ -49,8 +49,8 @@ github.com/mattn/go-isatty v0.0.24 h1:tGZZoVgT/KiqK1c8ocVLeDS8BSWMRd47J3Lbz7vsRe
 github.com/mattn/go-isatty v0.0.24/go.mod h1:nMCL3Zebbrt45jsMDgnfIwz6ydEQApk5oEI3HqDio6A=
 github.com/mattn/go-sqlite3 v1.14.22 h1:2gZY6PC6kBnID23Tichd1K+Z0oS6nE/XwU+Vz/5o4kU=
 github.com/mattn/go-sqlite3 v1.14.22/go.mod h1:Uh1q+B4BYcTPb+yiD3kU8Ct7aC0hY9fxUwlHK0RXw+Y=
-github.com/miekg/dns v1.1.74 h1:L8cDl5Wp6b/17P0GWzWj1kikjJZ1iGhoqSwcxpM1Vok=
-github.com/miekg/dns v1.1.74/go.mod h1:ZUqmJcMPWPy+rZbk6jrZnjjQKlVG6rWqurbnm1tD50w=
+github.com/miekg/dns v1.1.75 h1:98vcGi96zcw4XGBGYoBBNdKutmGIvrdI22oXzI52vzA=
+github.com/miekg/dns v1.1.75/go.mod h1:ZUqmJcMPWPy+rZbk6jrZnjjQKlVG6rWqurbnm1tD50w=
 github.com/molecule-man/go-brrr v1.2.0 h1:dOJU45BC3Gc2WXoxAW0rgCAgVuu2gruAOGncfieA0Jw=
 github.com/molecule-man/go-brrr v1.2.0/go.mod h1:7ybW6/7gA3oKY45jOfVNjSJDtrr6ea4tzbsTkjmQDC4=
 github.com/ncruces/go-strftime v1.3.0 h1:rE3FcPXcSVCUN+hXlzgzjwNcenf8oNrHoZzuGoh22RA=
@@ -85,8 +85,8 @@ github.com/xtaci/smux v1.5.65-0.20261229141818-23f85b8c4563 h1:/NW7X1lPqJIvnanxv
 github.com/xtaci/smux v1.5.65-0.20261229141818-23f85b8c4563/go.mod h1:YwZfnrfu9h0jfK3UFRKTMztxBQnCybtMD97MiSHU+jA=
 github.com/xtaci/xlib-go v1.0.10-0.20261224205032-a2d9abc2c24c h1:1xluBcGbNrL5rfYlQ5LIQBrXxB9rv2JIfAVubeAPdOI=
 github.com/xtaci/xlib-go v1.0.10-0.20261224205032-a2d9abc2c24c/go.mod h1:3eLQEvNnAFjtl4KIzpGdBCNhef0ffjAkPmzMwANERaw=
-github.com/xtls/xray-core v1.260327.1-0.20261230062847-d58322b5b82d h1:R0BDU45wZYEb01P+Yq03GoJ+I0in9ALZrXGhcX1kmbk=
-github.com/xtls/xray-core v1.260327.1-0.20261230062847-d58322b5b82d/go.mod h1:nUCpPx2/0NX7h9Bg9WYm/tkkypcAoXGCi5y+2wrUEvo=
+github.com/xtls/xray-core v1.260327.1-0.20261230222100-1b02833ebba0 h1:aHox9m5hQkZ8kFl4TZg24SF/MuSTji/2tvchflC3/0w=
+github.com/xtls/xray-core v1.260327.1-0.20261230222100-1b02833ebba0/go.mod h1:mm4crMairKiiqOyVVZg2NoR600JM9znHZ4roMPHPTYg=
 github.com/yuin/gopher-lua v0.0.0-20190206043414-8bfc7677f583/go.mod h1:gqRgreBUhTSL0GeU64rtZ3Uq3wtjOa/TB2YfrtkCbVQ=
 github.com/yuin/gopher-lua v1.1.2 h1:yF/FjE3hD65tBbt0VXLE13HWS9h34fdzJmrWRXwobGA=
 github.com/yuin/gopher-lua v1.1.2/go.mod h1:7aRmXIWl37SqRf0koeyylBEzJ+aPt8A+mmkQ4f1ntR8=
