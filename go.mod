@@ -16,7 +16,7 @@ require (
 	github.com/smartystreets/goconvey v1.8.2-0.20240306062457-a50310f1e3e5
 	github.com/stretchr/testify v1.12.1
 	github.com/xtaci/smux v1.5.65-0.20261229141818-23f85b8c4563
-	github.com/xtls/xray-core v1.260327.1-0.20261230222100-1b02833ebba0
+	github.com/xtls/xray-core v1.260327.1-0.20261231044821-b1ed35bdafa1
 	golang.org/x/crypto v0.62.0
 	golang.org/x/net v0.65.0
 	golang.org/x/sys v0.51.0
@@ -33,7 +33,7 @@ require (
 	github.com/database64128/netx-go v0.1.1 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/google/uuid v1.6.1-0.20241114170450-2d3c2a9cc518 // indirect
-	github.com/gopherjs/gopherjs v1.21.2-0.20261229160116-beddf4e17817 // indirect
+	github.com/gopherjs/gopherjs v1.21.2-0.20261231020034-9c935991dbd5 // indirect
 	github.com/jinzhu/inflection v1.0.0 // indirect
 	github.com/jinzhu/now v1.1.5 // indirect
 	github.com/jtolds/gls v4.20.0+incompatible // indirect
