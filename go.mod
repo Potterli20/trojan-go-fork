@@ -33,7 +33,7 @@ require (
 	github.com/database64128/netx-go v0.1.1 // indirect
 	github.com/dustin/go-humanize v1.1.0 // indirect
 	github.com/google/uuid v1.6.1-0.20241114170450-2d3c2a9cc518 // indirect
-	github.com/gopherjs/gopherjs v1.21.2-0.20261231020034-9c935991dbd5 // indirect
+	github.com/gopherjs/gopherjs v1.21.2-0.20261231212159-64a9dff18a58 // indirect
 	github.com/jinzhu/inflection v1.0.0 // indirect
 	github.com/jinzhu/now v1.1.5 // indirect
 	github.com/jtolds/gls v4.20.0+incompatible // indirect
